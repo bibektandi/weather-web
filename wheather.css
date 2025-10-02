@@ -1,0 +1,83 @@
+/* A nicer font and a soft gradient background for the whole page */
+body {
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to top, #cfd9df 0%, #e2ebf0 100%);
+}
+
+/* The main card for the weather app */
+#container {
+    height: 400px;
+    width: 400px;
+    background-color: #ffffff; /* Changed to white for a clean look */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* Aligns items to the top */
+    align-items: center;
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow for depth */
+    padding: 30px; /* Adds some internal spacing */
+    box-sizing: border-box; /* Ensures padding doesn't increase the total size */
+}
+
+/* Styling the search bar container */
+.search-container {
+    display: flex;
+    width: 100%; /* Makes the search bar take the full width of the container */
+    margin-bottom: 25px; /* Adds space between the search bar and the content box */
+}
+
+/* Styling the text input field */
+.search-container input {
+    flex-grow: 1; /* Allows the input to take up available space */
+    border: 1px solid #ccc;
+    border-right: none; /* Removes the border between input and button */
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 5px 0 0 5px; /* Rounds only the left corners */
+    outline: none; /* Removes the default blue outline on click */
+    transition: border-color 0.3s ease;
+}
+
+/* Adds a colored border when the input is focused (clicked on) */
+.search-container input:focus {
+    border-color: #007BFF;
+}
+
+/* Styling the search button */
+.search-container button {
+    padding: 12px 20px;
+    border: none;
+    background-color: #007BFF; /* A modern blue */
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0; /* Rounds only the right corners */
+    transition: background-color 0.3s ease;
+}
+
+/* Darkens the button slightly when the mouse hovers over it */
+.search-container button:hover {
+    background-color: #0056b3;
+}
+
+
+/* The box where the weather information will be displayed */
+#content {
+    width: 100%;
+    flex-grow: 1; /* Allows this box to fill the remaining space */
+    background-color: #f8f9fa; /* A very light grey */
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em; /* Larger text for the result */
+    color: #333;
+    padding: 20px;
+    box-sizing: border-box;
+}
